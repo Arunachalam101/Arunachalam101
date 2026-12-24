@@ -86,6 +86,6 @@
 
 <div align="center">
 
-**💗 Building AI that reviews, assists and creates 💗**
+**💗 Coding the Future 💗**
 
 </div>
