@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=2" alt="Arunachalam M, Founder and CEO of Aspire Code AI" width="100%">
+<img src="assets/banner-v2.svg" alt="Arunachalam M, Founder and CEO of Aspire Code AI" width="100%">
 
 ### ⚡ Founder & CEO - Aspire Code AI ⚡
 
