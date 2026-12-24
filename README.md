@@ -23,7 +23,7 @@
 
 **🧠 AI / ML**
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-d84bff?style=for-the-badge) ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-d84bff?style=for-the-badge) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow%20Lite-d84bff?style=for-the-badge&logo=tensorflow&logoColor=white) ![YOLOv8](https://img.shields.io/badge/YOLOv8-d84bff?style=for-the-badge) ![Generative AI](https://img.shields.io/badge/Generative%20AI-d84bff?style=for-the-badge) ![AI Agents](https://img.shields.io/badge/AI%20Agents-d84bff?style=for-the-badge) ![LLM Integration](https://img.shields.io/badge/LLM%20Integration-d84bff?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-d84bff?style=for-the-badge) ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-d84bff?style=for-the-badge) ![NLP](https://img.shields.io/badge/NLP-d84bff?style=for-the-badge) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-d84bff?style=for-the-badge) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow%20Lite-d84bff?style=for-the-badge&logo=tensorflow&logoColor=white) ![YOLOv8](https://img.shields.io/badge/YOLOv8-d84bff?style=for-the-badge) ![Generative AI](https://img.shields.io/badge/Generative%20AI-d84bff?style=for-the-badge) ![AI Agents](https://img.shields.io/badge/AI%20Agents-d84bff?style=for-the-badge) ![LLM Integration](https://img.shields.io/badge/LLM%20Integration-d84bff?style=for-the-badge)
 
 **🗄️ Backend & Database**
 
@@ -49,13 +49,13 @@
 
 ## 🚀 Projects I'm Building
 
-| Project | What it is |
-| :--- | :--- |
-| 🌐 **[OneLink Bharat](https://www.onelinkbharat.com/arun1402200514)** | Digital profile and connectivity platform |
-| 💍 **Matrimony** | Matrimonial platform with profile discovery, search, shortlist, and interest systems |
-| 🤖 **Jarvis AI** | Rust-based AI executive assistant and multi-agent orchestration system |
-| 🔐 **Aspire CodeGuard AI** | AI-powered GitHub pull request code review and vulnerability feedback |
-| ❤️ **[HeartFlow](https://github.com/Arunachalam101/Heartflow)** | Creative coding project with heart-inspired visual effects |
+<p align="center">
+<a href="https://www.onelinkbharat.com/arun1402200514"><img src="assets/cards/onelink.svg" alt="OneLink Bharat: Digital profile and connectivity platform" width="335"></a>
+<img src="assets/cards/matrimony.svg" alt="Matrimony: Matrimonial platform with profile discovery, search, shortlist, and interest systems" width="335">
+<img src="assets/cards/jarvis.svg" alt="Jarvis AI: Rust-based AI executive assistant and multi-agent orchestration system" width="335">
+<img src="assets/cards/codeguard.svg" alt="Aspire CodeGuard AI: AI-powered GitHub pull request code review and vulnerability feedback" width="335">
+<a href="https://github.com/Arunachalam101/Heartflow"><img src="assets/cards/heartflow.svg" alt="HeartFlow: Creative coding project with heart-inspired visual effects" width="335"></a>
+</p>
 
 ---
 
@@ -76,9 +76,13 @@
 
 ## 📬 Let's Connect
 
-- 👔 **CEO:** [ceo@aspirecodeai.com](mailto:ceo@aspirecodeai.com)
-- 🏢 **Company:** [aspirecodeai@gmail.com](mailto:aspirecodeai@gmail.com)
-- 🌐 **Website:** [www.aspirecodeai.com](https://www.aspirecodeai.com)
+<p align="center">
+<a href="https://www.linkedin.com/in/arunachalam-m-a2b943295/"><img src="assets/cards/linkedin.svg" alt="LinkedIn: Arunachalam M" width="335"></a>
+<a href="https://www.onelinkbharat.com/arun1402200514"><img src="assets/cards/portfolio.svg" alt="Portfolio: onelinkbharat.com" width="335"></a>
+<a href="https://www.aspirecodeai.com"><img src="assets/cards/website.svg" alt="Aspire Code AI: www.aspirecodeai.com" width="335"></a>
+<a href="mailto:ceo@aspirecodeai.com"><img src="assets/cards/ceo.svg" alt="CEO: ceo@aspirecodeai.com" width="335"></a>
+<a href="mailto:aspirecodeai@gmail.com"><img src="assets/cards/company.svg" alt="Company: aspirecodeai@gmail.com" width="335"></a>
+</p>
 
 <div align="center">
 

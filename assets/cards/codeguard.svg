@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250" width="500" height="250">
+<defs>
+<linearGradient id="codeguarde" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3dffa8"/><stop offset="1" stop-color="#2ee6ff"/></linearGradient>
+<radialGradient id="codeguardg"><stop offset="0" stop-color="#3dffa8" stop-opacity=".55"/><stop offset="1" stop-color="#3dffa8" stop-opacity="0"/></radialGradient>
+<linearGradient id="codeguards"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="codeguardc"><rect x="3" y="3" width="494" height="244" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.codeguards{animation:codeguards 5s ease-in-out infinite;animation-delay:3s;transform:translateX(-180px)}
+@keyframes codeguards{0%{transform:translateX(-180px)}45%,100%{transform:translateX(640px)}}
+.codeguardd{stroke-dasharray:160 90;animation:codeguardd 6s linear infinite}
+@keyframes codeguardd{to{stroke-dashoffset:-500}}
+.codeguardo{animation:codeguardo 4s ease-in-out infinite}
+@keyframes codeguardo{50%{opacity:.45}}
+</style>
+<g clip-path="url(#codeguardc)">
+<rect width="500" height="250" fill="#10071f"/>
+<ellipse class="codeguardo" cx="450" cy="10" rx="230" ry="170" fill="url(#codeguardg)"/>
+<rect class="codeguards" x="0" y="-60" width="110" height="370" fill="url(#codeguards)" transform="skewX(-18)"/>
+</g>
+<rect x="3" y="3" width="494" height="244" rx="20" fill="none" stroke="url(#codeguarde)" stroke-opacity=".45" stroke-width="3"/>
+<rect class="codeguardd" x="3" y="3" width="494" height="244" rx="20" fill="none" stroke="url(#codeguarde)" stroke-width="4"/>
+<rect x="24" y="22" width="56" height="56" rx="16" fill="url(#codeguarde)"/>
+<text x="52" y="61" font-size="30" text-anchor="middle">🔐</text>
+<text x="96" y="61" font-size="30" font-weight="800" fill="#fff">Aspire CodeGuard AI</text>
+<text x="28" y="118" font-size="20" fill="#e6dcf5">AI-powered GitHub pull request code review</text><text x="28" y="146" font-size="20" fill="#e6dcf5">and vulnerability feedback</text>
+<rect x="28" y="200" width="46" height="30" rx="15" fill="#3dffa8" fill-opacity=".16" stroke="#3dffa8"/><text x="51.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">AI</text><rect x="84" y="200" width="86" height="30" rx="15" fill="#3dffa8" fill-opacity=".16" stroke="#3dffa8"/><text x="127.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">GitHub</text>
+</svg>
