@@ -50,11 +50,11 @@
 ## 🚀 Projects I'm Building
 
 <p align="center">
-<a href="https://www.onelinkbharat.com/arun1402200514"><img src="assets/cards/onelink.svg" alt="OneLink Bharat: Digital profile and connectivity platform" width="310"></a>
-<img src="assets/cards/matrimony.svg" alt="Matrimony: Matrimonial platform with profile discovery, search, shortlist, and interest systems" width="310">
-<img src="assets/cards/jarvis.svg" alt="Jarvis AI: Rust-based AI executive assistant and multi-agent orchestration system" width="310">
-<img src="assets/cards/codeguard.svg" alt="Aspire CodeGuard AI: AI-powered GitHub pull request code review and vulnerability feedback" width="310">
-<a href="https://github.com/Arunachalam101/Heartflow"><img src="assets/cards/heartflow.svg" alt="HeartFlow: Creative coding project with heart-inspired visual effects" width="310"></a>
+<a href="https://www.onelinkbharat.com/arun1402200514"><img src="assets/cards/onelink.svg" alt="OneLink Bharat: Digital profile and connectivity platform" width="280"></a>
+<img src="assets/cards/matrimony.svg" alt="Matrimony: Matrimonial platform with profile discovery, search, shortlist, and interest systems" width="280">
+<img src="assets/cards/jarvis.svg" alt="Jarvis AI: Rust-based AI executive assistant and multi-agent orchestration system" width="280">
+<img src="assets/cards/codeguard.svg" alt="Aspire CodeGuard AI: AI-powered GitHub pull request code review and vulnerability feedback" width="280">
+<a href="https://github.com/Arunachalam101/Heartflow"><img src="assets/cards/heartflow.svg" alt="HeartFlow: Creative coding project with heart-inspired visual effects" width="280"></a>
 </p>
 
 ---
@@ -77,11 +77,11 @@
 ## 📬 Let's Connect
 
 <p align="center">
-<a href="https://www.linkedin.com/in/arunachalam-m-a2b943295/"><img src="assets/cards/linkedin.svg" alt="LinkedIn: Arunachalam M" width="310"></a>
-<a href="https://www.onelinkbharat.com/arun1402200514"><img src="assets/cards/portfolio.svg" alt="Portfolio: onelinkbharat.com" width="310"></a>
-<a href="https://www.aspirecodeai.com"><img src="assets/cards/website.svg" alt="Aspire Code AI: www.aspirecodeai.com" width="310"></a>
-<a href="mailto:ceo@aspirecodeai.com"><img src="assets/cards/ceo.svg" alt="CEO: ceo@aspirecodeai.com" width="310"></a>
-<a href="mailto:aspirecodeai@gmail.com"><img src="assets/cards/company.svg" alt="Company: aspirecodeai@gmail.com" width="310"></a>
+<a href="https://www.linkedin.com/in/arunachalam-m-a2b943295/"><img src="assets/cards/linkedin.svg" alt="LinkedIn: Arunachalam M" width="280"></a>
+<a href="https://www.onelinkbharat.com/arun1402200514"><img src="assets/cards/portfolio.svg" alt="Portfolio: onelinkbharat.com" width="280"></a>
+<a href="https://www.aspirecodeai.com"><img src="assets/cards/website.svg" alt="Aspire Code AI: www.aspirecodeai.com" width="280"></a>
+<a href="mailto:ceo@aspirecodeai.com"><img src="assets/cards/ceo.svg" alt="CEO: ceo@aspirecodeai.com" width="280"></a>
+<a href="mailto:aspirecodeai@gmail.com"><img src="assets/cards/company.svg" alt="Company: aspirecodeai@gmail.com" width="280"></a>
 </p>
 
 <div align="center">

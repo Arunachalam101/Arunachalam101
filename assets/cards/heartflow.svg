@@ -24,6 +24,6 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 <rect x="24" y="22" width="56" height="56" rx="16" fill="url(#heartflowe)"/>
 <text x="52" y="61" font-size="30" text-anchor="middle">❤️</text>
 <text x="96" y="61" font-size="30" font-weight="800" fill="#fff">HeartFlow</text>
-<text x="28" y="118" font-size="20" fill="#e6dcf5">Creative coding project with heart-inspired</text><text x="28" y="146" font-size="20" fill="#e6dcf5">visual effects</text>
+<text x="28" y="118" font-size="22" fill="#e6dcf5">Creative coding project with heart-</text><text x="28" y="146" font-size="22" fill="#e6dcf5">inspired visual effects</text>
 <rect x="28" y="200" width="86" height="30" rx="15" fill="#ff2d92" fill-opacity=".16" stroke="#ff2d92"/><text x="71.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Python</text><rect x="124" y="200" width="106" height="30" rx="15" fill="#ff2d92" fill-opacity=".16" stroke="#ff2d92"/><text x="177.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Creative</text>
 </svg>

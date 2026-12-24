@@ -24,6 +24,6 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 <rect x="24" y="22" width="56" height="56" rx="16" fill="url(#websitee)"/>
 <text x="52" y="61" font-size="30" text-anchor="middle">🚀</text>
 <text x="96" y="61" font-size="30" font-weight="800" fill="#fff">Aspire Code AI</text>
-<text x="28" y="118" font-size="20" fill="#e6dcf5">www.aspirecodeai.com</text>
+<text x="28" y="118" font-size="22" fill="#e6dcf5">www.aspirecodeai.com</text>
 
 </svg>

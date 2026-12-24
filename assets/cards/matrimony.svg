@@ -24,6 +24,6 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 <rect x="24" y="22" width="56" height="56" rx="16" fill="url(#matrimonye)"/>
 <text x="52" y="61" font-size="30" text-anchor="middle">💍</text>
 <text x="96" y="61" font-size="30" font-weight="800" fill="#fff">Matrimony</text>
-<text x="28" y="118" font-size="20" fill="#e6dcf5">Matrimonial platform with profile discovery,</text><text x="28" y="146" font-size="20" fill="#e6dcf5">search, shortlist, and interest systems</text>
+<text x="28" y="118" font-size="22" fill="#e6dcf5">Matrimonial platform with profile</text><text x="28" y="146" font-size="22" fill="#e6dcf5">discovery, search, shortlist, and</text><text x="28" y="174" font-size="22" fill="#e6dcf5">interest systems</text>
 <rect x="28" y="200" width="86" height="30" rx="15" fill="#b14bff" fill-opacity=".16" stroke="#b14bff"/><text x="71.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Search</text><rect x="124" y="200" width="116" height="30" rx="15" fill="#b14bff" fill-opacity=".16" stroke="#b14bff"/><text x="182.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Shortlist</text>
 </svg>

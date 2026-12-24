@@ -24,6 +24,6 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 <rect x="24" y="22" width="56" height="56" rx="16" fill="url(#onelinke)"/>
 <text x="52" y="61" font-size="30" text-anchor="middle">🌐</text>
 <text x="96" y="61" font-size="30" font-weight="800" fill="#fff">OneLink Bharat</text>
-<text x="28" y="118" font-size="20" fill="#e6dcf5">Digital profile and connectivity platform</text>
+<text x="28" y="118" font-size="22" fill="#e6dcf5">Digital profile and connectivity</text><text x="28" y="146" font-size="22" fill="#e6dcf5">platform</text>
 <rect x="28" y="200" width="106" height="30" rx="15" fill="#ff2d92" fill-opacity=".16" stroke="#ff2d92"/><text x="81.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Profiles</text><rect x="144" y="200" width="96" height="30" rx="15" fill="#ff2d92" fill-opacity=".16" stroke="#ff2d92"/><text x="192.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Connect</text>
 </svg>

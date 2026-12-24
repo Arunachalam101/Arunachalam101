@@ -24,6 +24,6 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 <rect x="24" y="22" width="56" height="56" rx="16" fill="url(#jarvise)"/>
 <text x="52" y="61" font-size="30" text-anchor="middle">🤖</text>
 <text x="96" y="61" font-size="30" font-weight="800" fill="#fff">Jarvis AI</text>
-<text x="28" y="118" font-size="20" fill="#e6dcf5">Rust-based AI executive assistant and multi-</text><text x="28" y="146" font-size="20" fill="#e6dcf5">agent orchestration system</text>
+<text x="28" y="118" font-size="22" fill="#e6dcf5">Rust-based AI executive assistant and</text><text x="28" y="146" font-size="22" fill="#e6dcf5">multi-agent orchestration system</text>
 <rect x="28" y="200" width="66" height="30" rx="15" fill="#2ee6ff" fill-opacity=".16" stroke="#2ee6ff"/><text x="61.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Rust</text><rect x="104" y="200" width="136" height="30" rx="15" fill="#2ee6ff" fill-opacity=".16" stroke="#2ee6ff"/><text x="172.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Multi-Agent</text>
 </svg>

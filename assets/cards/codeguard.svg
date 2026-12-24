@@ -24,6 +24,6 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
 <rect x="24" y="22" width="56" height="56" rx="16" fill="url(#codeguarde)"/>
 <text x="52" y="61" font-size="30" text-anchor="middle">🔐</text>
 <text x="96" y="61" font-size="30" font-weight="800" fill="#fff">Aspire CodeGuard AI</text>
-<text x="28" y="118" font-size="20" fill="#e6dcf5">AI-powered GitHub pull request code review</text><text x="28" y="146" font-size="20" fill="#e6dcf5">and vulnerability feedback</text>
+<text x="28" y="118" font-size="22" fill="#e6dcf5">AI-powered GitHub pull request code</text><text x="28" y="146" font-size="22" fill="#e6dcf5">review and vulnerability feedback</text>
 <rect x="28" y="200" width="46" height="30" rx="15" fill="#3dffa8" fill-opacity=".16" stroke="#3dffa8"/><text x="51.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">AI</text><rect x="84" y="200" width="86" height="30" rx="15" fill="#3dffa8" fill-opacity=".16" stroke="#3dffa8"/><text x="127.0" y="220" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">GitHub</text>
 </svg>
