@@ -57,19 +57,13 @@
 | 🔐 **Aspire CodeGuard AI** | AI-powered GitHub pull request code review and vulnerability feedback |
 | ❤️ **[HeartFlow](https://github.com/Arunachalam101/Heartflow)** | Creative coding project with heart-inspired visual effects |
 
-<div align="center">
-
-<a href="https://github.com/Arunachalam101/Heartflow"><img src="https://raw.githubusercontent.com/Arunachalam101/Heartflow/main/docs/demo.gif" alt="HeartFlow: hearts assembling into a portrait" width="300"></a>
-
-*HeartFlow: your image, reborn in a flow of hearts.*
-
-</div>
-
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
+
+<a href="https://github.com/Arunachalam101?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FArunachalam101&query=%24.public_repos&label=%F0%9F%93%A6%20PUBLIC%20REPOSITORIES&color=ff2d92&labelColor=1a0730&style=for-the-badge" alt="Public repository count" height="40"></a>
 
 <img src="https://github-readme-stats.vercel.app/api?username=Arunachalam101&show_icons=true&bg_color=0a0612&title_color=ff2d92&text_color=e9d5ff&icon_color=39d5ff&border_color=d84bff" alt="GitHub stats" height="170">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arunachalam101&layout=compact&bg_color=0a0612&title_color=ff2d92&text_color=e9d5ff&icon_color=39d5ff&border_color=d84bff" alt="Top languages" height="170">
